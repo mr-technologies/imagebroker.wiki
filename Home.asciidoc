@@ -4,10 +4,9 @@ OpenCV built with CUDA and OpenGL support is required by default.
 Script below can be used on NVIDIA Jetson platform to build and install a correct OpenCV version.
 Alternative is to switch to CPU rendering code-path (much slower), which doesn't depend on CUDA and OpenGL support in OpenCV:
 
-. change first line of `imagebroker.cpp` to read `#define OPENCV_HAS_CUDA_AND_OPENGL 0`
-. change the following values in `imagebroker.json`:
-.. `chains/test_chain/elements/gpuproc/elements/export_to_device/type` to `"export_to_hostmem"`
-.. `chains/test_chain/elements/exporter/device_id` to `"cpu_dev"`
+* change the following values in `imagebroker.json` (see inline comments there for guidance):
+.. `chains/main/elements/gpuproc/elements/export/type` to `"export_to_hostmem"`
+.. `chains/main/elements/exporter/device_id` to `"cpu_dev"`
 
 == OpenCV build script for Jetson
 
