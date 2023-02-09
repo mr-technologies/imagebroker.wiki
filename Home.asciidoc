@@ -11,6 +11,7 @@ Alternatively one can switch to CPU rendering code-path (much slower), which doe
 
 See `linux/install_opencv.sh` script, which builds OpenCV library with CUDA and OpenGL support.
 Tested on Ubuntu 20.04 and L4T R32.7.2.
+On Ubuntu it is assumed that https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#network-repo-installation-for-ubuntu[`cuda-keyring`] package is already installed.
 
 == Installing OpenCV on Windows
 
