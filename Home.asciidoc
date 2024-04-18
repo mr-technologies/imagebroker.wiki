@@ -1,7 +1,7 @@
 = Dependencies
 
 OpenCV built with CUDA and OpenGL support is required by default.
-Alternatively one can switch to CPU rendering code-path (much slower), which doesn't depend on CUDA and OpenGL support in OpenCV:
+Alternatively one can switch to CPU rendering code-path (slower), which doesn't depend on CUDA support in OpenCV:
 
 * change the following values in `imagebroker.json` (see inline comments there for guidance):
 .. `chains/main/elements/gpuproc/elements/export/type` to `"export_to_hostmem"`
@@ -15,7 +15,5 @@ On Ubuntu it is assumed that https://docs.nvidia.com/cuda/cuda-installation-guid
 
 == Installing OpenCV on Windows
 
-The simplest way to use OpenCV on Windows is to download the official release: https://opencv.org/releases/ (tested with version 4.6.0).
-The downside of this solution is a lack of CUDA and OpenGL support.
-To have OpenCV detected, after unpacking the package add environment variable named `OpenCV_DIR` with value equal to path to `build` sub-directory of the unpacked OpenCV package.
-Also another path has to be added to PATH environment variable (pay attention to cmake output) or `\*.dll` files copied from that directory near the resulting `imagebroker.exe` executable (so to `build*/bin` directory) to be able to run the sample application.
+Please refer to the beginning of the following article:
+https://mr-technologies.com/iff-sdk/latency-mesurement/
