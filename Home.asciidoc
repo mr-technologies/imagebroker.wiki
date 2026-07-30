@@ -10,7 +10,7 @@ Alternatively one can switch to CPU rendering code-path (slower), which doesn't 
 == Installing OpenCV on Linux
 
 See `linux/install_opencv.sh` script, which builds OpenCV library with CUDA and OpenGL support.
-It was tested on Ubuntu 20.04, 24.04, NVIDIA Jetson Linux 35, 36 and 38.
+It was tested on Ubuntu 20.04, 24.04, NVIDIA Jetson Linux 35, 36, 38 and 39.
 
 == Installing OpenCV on Windows
 
